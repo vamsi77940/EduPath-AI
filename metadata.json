@@ -1,0 +1,5 @@
+{
+  "name": "College Admission Assistance Agent",
+  "description": "A RAG-powered assistant for Indian students to find the best colleges based on rank, budget, and location.",
+  "requestFramePermissions": []
+}
